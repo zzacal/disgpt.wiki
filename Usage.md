@@ -1,3 +1,4 @@
 Sample usage
 
-![Screen Recording 2023-03-28 at 11 43 32 AM](https://user-images.githubusercontent.com/54555150/228338468-151e4b02-cabd-4170-b1c0-8ea3d993cf9a.gif)
+
+![sample-small-max](https://user-images.githubusercontent.com/54555150/228340161-2ff8da76-c2e5-4fb8-b8bc-da0f3de9e74e.gif)
